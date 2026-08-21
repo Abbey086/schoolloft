@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+    <style>
+        body { font-family: sans-serif; font-size: 11px; color: #1f2937; }
+        .header-table, .bio-table, .marks-table, .grading-table, .footer-table { width: 100%; border-collapse: collapse; }
+        .header-table td { vertical-align: middle; }
+        .school-title { font-size: 24px; font-weight: bold; color: #0d9488; margin: 0; }
+        .school-sub { font-size: 14px; color: #6b7280; }
+        .report-title { font-size: 18px; font-weight: bold; color: #115e59; text-transform: uppercase; margin-top: 4px; text-align: center; }
+        
+        .bio-table { margin: 10px 0; }
+        .bio-table td { padding: 2px 8px; font-size: 16px;   }
+        .bio-table td strong { position: relative; top: -12px; text-transform: uppercase; }
+        .bio-label { color: #6b7280; font-size: 14px; display: block; }
+        
+         
+        .marks-table th { background: #0d9488; color: #ffffff; padding: 6px; font-size: 14px; text-transform: uppercase; border: 1px solid #0d9488; }
+        .marks-table td { padding: 6px; border: 1px solid #e5e7eb; font-size: 15px; }
+        .bg-alt { background: #f9fafb; }
+        
+        .grading-table { margin-top: 10px; border: 1px solid #cbd5e1; }
+        .grading-table th { background: #334155; color: #fff; font-size: 14px; text-transform: uppercase; padding: 3px; }
+        .grading-table td { text-align: center; padding: 4px; font-size: 14px; border: 1px solid #cbd5e1; background: #f8fafc; }
+
+        .remark-box { padding: 8px; margin-top: 8px;  }
+        .remark-title { font-weight: bold; color: #374151; font-size: 16px; }
+        .remark-text { color: #4b5563; font-style: italic; font-size: 16px; margin-top: 2px; }
+
+        .footer-table { margin-top: 15px; padding-top: 10px; }
+        .footer-label { font-size: 14px; color: #9ca3af; text-transform: uppercase; font-weight: bold; }
+        .footer-val { font-size: 16px; font-weight: bold; color: #1f2937; }
+    </style>
+    </head>
+    <body>
+
+        <img src="../global/default.png" class="watermark" style="width: 70%; height: auto; position: absolute; top: 30%; z-index: -1; opacity: 0.1; left: 15%;">
+
+        <!-- Header -->
+        <table class="header-table">
+            <tr>
+                <td width="10%"><img src="../global/default.png" style="width: 55px; height: auto;"></td>
+                <td width="70%" style="padding-left: 10px;">
+                    <div class="school-title">SCHOOL LOFT INTERNATIONAL ACADEMY</div>
+                    <div class="school-sub">P.O. Box 7062, Kampala  Tel: +256 414 000111  Email: info@schoolloft.ac.ug</div>
+                </td>
+                <td width="20%">
+                    <img src="../global/default.jpg" style="width: 70px; height: 70px; border-radius: 8px; float: right;">
+                </td>
+            </tr>
+        </table>
+
+        <div class="report-title">End of Term 1 Student Assessment Performance Report (2026)</div>
+              
+        <!-- Student Bio & Photo -->
+        <table class="bio-table">
+            <tr>
+                
+                <td width="85%" style="padding: 0;">
+                    <table width="100%" style="border-collapse: collapse;">
+                        <tr>
+                            <td width="50%"><span class="bio-label">Student Name</span><br><strong>' . $name . '</strong></td>
+                            <td width="50%"><span class="bio-label">Admission No</span><br><strong style="font-family: monospace;">' . $adm . '</strong></td>
+                        </tr>
+                        <tr>
+                            <td><span class="bio-label">Class & Stream</span><br><strong>' . $class . '</strong></td>
+                            <td><span class="bio-label">Class Rank</span><br><strong>' . $rank . '</strong></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+
+        <!-- Marks Matrix -->
+        <table class="marks-table">
+            <thead>
+                <tr>
+                    <th align="left">Subject Name</th>
+                    <th width="10%" align="center">BOT (20%)</th>
+                    <th width="10%" align="center">MOT (30%)</th>
+                    <th width="10%" align="center">EOT (50%)</th>
+                    <th width="10%" align="center">Final (%)</th>
+                    <th width="8%" align="center">Grade</th>
+                    <th align="left">Subject Teacher Remarks</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><b>Mathematics</b></td>
+                    <td align="center">18/20</td>
+                    <td align="center">25/30</td>
+                    <td align="center">42/50</td>
+                    <td align="center"><b>85%</b></td>
+                    <td align="center" style="color:#0f766e; font-weight:bold;">D1</td>
+                    <td>Exceptional command of algebraic equations</td>
+                </tr>
+                <tr class="bg-alt">
+                    <td><b>Physics</b></td>
+                    <td align="center">15/20</td>
+                    <td align="center">24/30</td>
+                    <td align="center">41/50</td>
+                    <td align="center"><b>80%</b></td>
+                    <td align="center" style="color:#0f766e; font-weight:bold;">D1</td>
+                    <td>Strong analytical and practical skills</td>
+                </tr>
+                <tr>
+                    <td><b>English Language</b></td>
+                    <td align="center">14/20</td>
+                    <td align="center">20/30</td>
+                    <td align="center">36/50</td>
+                    <td align="center"><b>70%</b></td>
+                    <td align="center" style="color:#1d4ed8; font-weight:bold;">C3</td>
+                    <td>Good expression, work on essay structure</td>
+                </tr>
+                <tr class="bg-alt">
+                    <td><b>Chemistry</b></td>
+                    <td align="center">12/20</td>
+                    <td align="center">19/30</td>
+                    <td align="center">33/50</td>
+                    <td align="center"><b>64%</b></td>
+                    <td align="center" style="color:#1d4ed8; font-weight:bold;">C4</td>
+                    <td>Steady progress shown this term</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Grading Scale Matrix -->
+        <table class="grading-table">
+            <thead>
+                <tr>
+                    <th colspan="9">Official Academic Grading Scale</th>
+                </tr>
+            </thead>
+            <tr>
+                <td><b>D1</b><br>(80-100%)</td>
+                <td><b>D2</b><br>(75-79%)</td>
+                <td><b>C3</b><br>(70-74%)</td>
+                <td><b>C4</b><br>(65-69%)</td>
+                <td><b>C5</b><br>(60-64%)</td>
+                <td><b>C6</b><br>(55-59%)</td>
+                <td><b>P7</b><br>(50-54%)</td>
+                <td><b>P8</b><br>(45-49%)</td>
+                <td><b>F9</b><br>(0-44%)</td>
+            </tr>
+        </table>
+
+        <!-- Remarks -->
+        <div class="remark-box">
+            <span class="remark-title">Class Teacher\'s Remarks:</span>
+            <div class="remark-text">"Disciplined, attentive, and highly motivated student. Maintained top positions consistently."</div>
+        </div>
+
+        <div class="remark-box">
+            <span class="remark-title">Headteacher\'s Remarks:</span>
+            <div class="remark-text">"Excellent result. Promoted to maintain the same effort standard."</div>
+        </div>
+
+        <!-- Footer -->
+        <table class="footer-table">
+            <tr>
+                <td width="50%">
+                    <span class="footer-label">Next Term Begins</span><br>
+                    <span class="footer-val">25th May 2026</span>
+                </td>
+                <td width="50%" align="right" style="border-top: 2px gray solid">
+                    <span class="footer-label">Official Stamp & Signature</span><br>
+                    <span style="font-family: serif; font-style: italic; font-weight: bold; color: #0d9488; font-size: 13px;">Mr. Okello - Headmaster</span>
+                </td>
+            </tr>
+        </table>
+
+    </body>
+    </html>
